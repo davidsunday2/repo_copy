@@ -1,0 +1,11 @@
+# Environment Variables Template
+# Copy this file to .env and fill in your actual API keys
+
+# OpenAI API Key (required for AI functionality)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Pinecone API Key (required for vector database)
+PINECONE_API_KEY=your_pinecone_api_key_here
+
+# SerpAPI Key (required for search functionality)
+SERPAPI_API_KEY=your_serpapi_api_key_here
